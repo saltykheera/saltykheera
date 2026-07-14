@@ -1,3 +1,23 @@
+### Open Source — 74+ Merged PRs/MRs Across 5 Major Projects
+
+**1. [RUXAILAB](https://github.com/ruxailab/RUXAILAB/pulls?q=is%3Apr+is%3Amerged+author%3Asaltykheera)** — Vue.js · Firebase · Express.js · FastAPI · GSoC 2025 · 40 PRs
+- Contributed backend improvements for AI accessibility testing workflows
+- Built and iterated on production-oriented accessibility modules
+
+**2. [SignIt (Wikimedia / Lingua Libre)](https://github.com/lingua-libre/SignIt/pulls?q=is%3Apr+is%3Amerged+author%3Asaltykheera)** — JavaScript · web-ext · OOjs · 6 PRs
+- Added and refined extension features in a browser-based sign language tooling project
+- Improved usability through iterative fixes and enhancements
+
+**3. [Lingua Libre (Wikimedia France)](https://gitlab.wikimedia.org/repos/wikimedia-france/lingua-libre/lingua-libre/-/merge_requests?scope=all&state=merged&author_username=vishalkumar)** — Vue.js · Django · Python · 6 MRs
+- Contributed full-stack fixes and feature updates in a multilingual open knowledge project
+- Improved maintainability through targeted merge requests
+
+**4. Avanti Fellows** — Elixir · PostgreSQL · Next.js · ONNX · AI/ML · 22 PRs combined
+- [db-service](https://github.com/avantifellows/db-service/pulls?q=is%3Apr+is%3Amerged+author%3Asaltykheera) — Contributed to backend services and database schema evolution
+- [college-predictor](https://github.com/avantifellows/college-predictor/pulls?q=is%3Apr+is%3Amerged+author%3Asaltykheera) — Contributed to API and model integration workflows, improved project quality checks
+
+---
+
 <h1 align="center">Hey, I'm Vishal 👋</h1>
 
 <p align="center">
@@ -28,35 +48,6 @@ I build backend-first developer tools and accessibility-focused systems through 
 |---|---|---|
 | [Avanti Fellow](https://avantifellows.org/about) | SDE Intern | Worked on database and backend development for the core `db-service` and improved service reliability. |
 | [RUXAILAB](https://github.com/ruxailab) | GSoC Mentee | Worked on backend for an AI accessibility testing tool and built 3 core accessibility testing modules. |
-
----
-
-### Open Source - 74+ merged PRs across 5 major projects
-
-**[RUXAILAB](https://github.com/ruxailab/RUXAILAB)** - Vue.js · Firebase · Express.js · FastAPI · GSoC 2025 · 40 PRs
-- Merged PRs: [https://github.com/ruxailab/RUXAILAB/pulls?q=is%3Apr+is%3Amerged+author%3Asaltykheera](https://github.com/ruxailab/RUXAILAB/pulls?q=is%3Apr+is%3Amerged+author%3Asaltykheera)
-- Contributed backend improvements for AI accessibility testing workflows
-- Built and iterated on production-oriented accessibility modules
-
-**[Lingua Libre](https://gitlab.wikimedia.org/repos/wikimedia-france/lingua-libre/lingua-libre)** - Vue.js · Django · Python · Wikimedia · 6 MRs
-- Merged MRs: [https://gitlab.wikimedia.org/repos/wikimedia-france/lingua-libre/lingua-libre/-/merge_requests?scope=all&state=merged&author_username=vishalkumar](https://gitlab.wikimedia.org/repos/wikimedia-france/lingua-libre/lingua-libre/-/merge_requests?scope=all&state=merged&author_username=vishalkumar)
-- Contributed full-stack fixes and feature updates in a multilingual open knowledge project
-- Improved maintainability through targeted merge requests
-
-**[SignIt](https://github.com/lingua-libre/SignIt)** - JavaScript · web-ext · OOjs · 6 PRs
-- Merged PRs: [https://github.com/lingua-libre/SignIt/pulls?q=is%3Apr+is%3Amerged+author%3Asaltykheera](https://github.com/lingua-libre/SignIt/pulls?q=is%3Apr+is%3Amerged+author%3Asaltykheera)
-- Added and refined extension features in a browser-based sign language tooling project
-- Improved usability through iterative fixes and enhancements
-
-**[Avanti Fellows db-service](https://github.com/avantifellows/db-service)** - Elixir · PostgreSQL · API/DB Schema · 4 PRs
-- Merged PRs: [https://github.com/avantifellows/db-service/pulls?q=is%3Apr+is%3Amerged+author%3Asaltykheera](https://github.com/avantifellows/db-service/pulls?q=is%3Apr+is%3Amerged+author%3Asaltykheera)
-- Contributed to backend services and database schema evolution in production workflows
-- Improved API and data-layer behavior with focused engineering fixes
-
-**[db-service](https://github.com/avantifellows/college-predictor)** - Next.js · Husky · API · ONNX · AI/ML model · 18 PRs
-- Merged PRs: [https://github.com/avantifellows/college-predictor/pulls?q=is%3Apr+is%3Amerged+author%3Asaltykheera](https://github.com/avantifellows/college-predictor/pulls?q=is%3Apr+is%3Amerged+author%3Asaltykheera)
-- Contributed to API and model integration workflows
-- Improved project quality checks and development workflow reliability
 
 ---
 
